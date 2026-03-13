@@ -12,14 +12,11 @@ ComfyUI用のスマートでオールインワンなチェックポイントロ�
 
 ## インストール方法
 
-### ComfyUI Managerからの導入（推奨）
-[ComfyUI-Manager](https://github.com/ltdrdata/ComfyUI-Manager) 経由でインストール可能です。「Install Custom Nodes」メニューから `USK Smart Checkpoint Loader` で検索してください。
-
 ### 手動でのインストール
 1. ComfyUIの `custom_nodes` フォルダに移動します。
 2. このリポジトリをクローンします:
    ```bash
-   git clone [https://github.com/dokukobura/comfyui-usk-utils.git](https://github.com/dokukobura/comfyui-usk-utils.git)
+   git clone https://github.com/dokukobura/comfyui-usk-utils.git
    ```
 3. ComfyUIを再起動します。
 
